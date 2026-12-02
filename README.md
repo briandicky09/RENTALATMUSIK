@@ -5,7 +5,6 @@
 [![PHP](https://img.shields.io/badge/PHP-PDO_MySQL-777BB4?style=for-the-badge&logo=php&logoColor=white)](https://www.php.net)
 [![MySQL](https://img.shields.io/badge/MySQL-Database-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com)
 [![Bootstrap](https://img.shields.io/badge/Bootstrap-5-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)](https://getbootstrap.com)
-[![License](https://img.shields.io/badge/License-MIT-2563EB?style=for-the-badge)](LICENSE)
 
 <p>
   <a href="#fitur-utama">Fitur Utama</a> •
@@ -75,7 +74,7 @@ flowchart LR
 
 ```text
 RENTALATMUSIK/
-├── config/database.php          # Koneksi PDO MySQL, session, helper rupiah() & require_login()
+└── config/database.php          # Koneksi PDO MySQL, session, helper rupiah() & require_login()
 ├── includes/                    # header.php, sidebar.php, topbar.php, footer.php
 ├── assets/                      # css/style.css & js/app.js
 ├── index.php                    # Dashboard statistik & tren pendapatan 6 bulan
@@ -85,7 +84,6 @@ RENTALATMUSIK/
 ├── laporan.php                  # Rekapitulasi laporan rental
 ├── search.php                   # Pencarian data
 ├── login.php · logout.php · profile.php
-└── LICENSE                      # MIT License
 ```
 
 </details>
